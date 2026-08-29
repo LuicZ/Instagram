@@ -42,8 +42,10 @@ hearts.forEach(function(heart, index) {
         heart.classList.toggle("liked");
 
         if (heart.classList.contains("liked")) {
+            heart.src = "images/filled_Heart.png";
             posts[index].likes++;
         } else {
+            heart.src = "images/icon-heart.png";
             posts[index].likes--;
         }
 
@@ -58,6 +60,7 @@ postImages.forEach(function(postImage, index) {
         if (!hearts[index].classList.contains("liked")) {
 
             hearts[index].classList.add("liked");
+            hearts[index].src = "images/filled_Heart.png";
 
             posts[index].likes++;
 
@@ -65,4 +68,3 @@ postImages.forEach(function(postImage, index) {
         }
     });
 });
-
