@@ -28,16 +28,41 @@ const posts = [
     }
 ]
 
-const hearts = document.querySelectorAll(".heart");
 
-hearts.forEach(function(heart) {
+
+
+
+const hearts = document.querySelectorAll(".heart");
+const postImages = document.querySelectorAll(".post");
+const likeTexts = document.querySelectorAll(".likes");
+
+hearts.forEach(function(heart, index) {
     heart.addEventListener("click", function() {
+
         heart.classList.toggle("liked");
 
         if (heart.classList.contains("liked")) {
-            heart.src = "images/filled_Heart.png";
+            posts[index].likes++;
         } else {
-            heart.src = "images/icon-heart.png";
+            posts[index].likes--;
+        }
+
+        likeTexts[index].textContent = posts[index].likes + " likes";
+    });
+});
+
+
+postImages.forEach(function(postImage, index) {
+    postImage.addEventListener("dblclick", function() {
+
+        if (!hearts[index].classList.contains("liked")) {
+
+            hearts[index].classList.add("liked");
+
+            posts[index].likes++;
+
+            likeTexts[index].textContent = posts[index].likes + " likes";
         }
     });
 });
+
