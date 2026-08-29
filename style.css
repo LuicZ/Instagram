@@ -1,0 +1,55 @@
+body {
+    font-family: source-sans-pro, sans-serif;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {    
+    width: 127px;
+    height: 100px;
+
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile {
+    display: flex; 
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-text {
+    display:flex;
+    flex-direction: column;
+}
+
+.name, .location {
+    margin: 0;
+}
+
+.name {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.location {
+    font-size: 12px;
+   color: #000000;
+}
+
+
+.post {
+    width: 100%;
+    height: auto;
+    margin: 10px auto;
+    max-width: 932px;
+}
