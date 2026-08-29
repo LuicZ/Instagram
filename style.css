@@ -6,6 +6,9 @@ body {
 header {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: 0;
 }
 
 .logo {    
@@ -19,6 +22,7 @@ header {
     height: 50px;
     border-radius: 50%;
     overflow: hidden;
+    margin-left: 5px;
 }
 
 .profile {
@@ -52,4 +56,21 @@ header {
     height: auto;
     margin: 10px auto;
     max-width: 932px;
+    display: block;
+}
+
+.emojis {
+    display: flex;
+    width: 100px;
+    height: 30px;
+}
+
+.favicon {
+    padding: 0 10px;
+}
+
+.likes, .username {
+    margin-left: 10px;
+    color: #000;
+    font-weight: bold;
 }
