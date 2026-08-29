@@ -27,3 +27,17 @@ const posts = [
         likes: 152
     }
 ]
+
+const hearts = document.querySelectorAll(".heart");
+
+hearts.forEach(function(heart) {
+    heart.addEventListener("click", function() {
+        heart.classList.toggle("liked");
+
+        if (heart.classList.contains("liked")) {
+            heart.src = "images/filled_Heart.png";
+        } else {
+            heart.src = "images/icon-heart.png";
+        }
+    });
+});
