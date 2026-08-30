@@ -25,6 +25,13 @@ header {
     margin-left: 5px;
 }
 
+.main {
+    width: 90%;
+    max-width: 600px; 
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
 .profile {
     display: flex; 
     align-items: center;
